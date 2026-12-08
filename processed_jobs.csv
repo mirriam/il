@@ -217,3 +217,79 @@ e0e9ede3a5e2d25b,posted,2026-12-08T19:48:29.173220,33411,https://israel.mimusjob
 That’s why we made it our mission to build the Quantum Orchestration Platform (QOP): the platform to realize the full potential of quantum computing technologies at any scale and deliver the most advanced quantum capabilities to quantum system developers. 
 
 Built by a world-class multidisciplinary team of quantum scientists and engineers, the QOP powers quantum breakthroughs and accelerates the path towards the new age of quantum computing.",https://il.linkedin.com/jobs/view/fpga-design-engineer-at-quantum-machines-4418258103,2027-03-08,,FPGA Design Engineer,"Quantum Machines is a global leader in control systems for quantum computing, a field on the verge of exponential growth. Our innovative hardware and software mark a groundbreaking approach in quantum computer control, scaling from individual qubits to expansive arrays of thousands. At the core of QM lies a passionate and ambitious team committed to reshaping the construction and operation of quantum computers. Our work is fueled by a deep understanding of customer needs, driving us to deliver unparalleled solutions in this revolutionary field. We are looking for ahands-on FPGA Design Engineer, specialized in high-performance digital design and FPGA-based system development, as part of the QM-Platform team. This role involves ownership of FPGA interfaces and connectivity logic, including high-speed communication blocks, platform integration, and close collaboration with embedded and hardware teams. You will work on complex FPGA/So C platforms, enabling robust and scalable solutions for quantum control systems. Responsibilities Own the design and implementation of FPGA-based interfaces such as PCIe, I 2 C, SPI, and high-speed GT communication. Develop and integrate FPGA logic on advanced platforms, including Xilinx Ultra Scale+ and Versal. Collaborate closely with embedded, hardware, and system teams to ensure seamless HW/SW/FPGA integration. Drive FPGA bring-up, debugging, and validation at both lab and system levels. Participate in system architecture definition and cross-team design decisions. Requirements: Must-Haves 3+ years of experience in FPGA design and digital system development. Strong proficiency in Verilog/System Verilog RTL design. Hands-on experience with Xilinx FPGA families (Ultra Scale+, Zynq, or Versal). Experience implementing and debugging high-speed interfaces (PCIe, Ethernet, JESD, or similar). Solid understanding of FPGA development flows, including synthesis, place & route, and timing closure. Experience with lab debugging tools (e. g., ILA/Chip Scope, oscilloscopes, logic analyzers). Experience with simulation and verification methodologies (RTL and gate-level). Strong problem-solving skills and attention to detail. B. Sc. or higher in Electrical Engineering, Computer Engineering, or equivalent. Strong communication skills and ability to collaborate across teams. Advantages Experience with Versal architecture, including No C design and integration. Background in ASIC design or verification. Familiarity with FPGA backend flows and static timing analysis (STA). Scripting experience (Python, TCL, Makefile) and/or C/C++ knowledge.",fallback_website,en,"Quantum Machines is a global leader in control systems for quantum computing, a field on the verge of exponential growth. Our innovative hardware and software mark a groundbreaking approach in quantum computer control…"
+48af1ba8853c6e36,posted,2026-12-08T19:51:21.350328,38901,https://israel.mimusjobs.com/job/metallurgist-engineer/,Metallurgist Engineer,Full Time,Master's Degree,3 - 5 Years,Nof HaGalil,Semiconductor Manufacturing,2026-11-23,2027-03-08,"Join UCT and be part of the fastest-growing sector in the world! We indirectly touch every semiconductor chip that goes into every smartphone, smart car and device that uses artificial intelligence.This is a critical time for the semiconductor industry and for UCT - as technology evolves, we evolve with it. UCT is a diverse workplace where every talented employee is committed to continuous innovation, challenging the status quo and exceeding customer expectations. If you are a person with a relentless drive to succeed, a strong focus on quality with a passion for success -join us today! UCT is looking for a talented Metallurgistto join us in Israel! Job Summary: The Metallurgist is a specialized role responsible for providing materials hands-on evaluation and testing, supporting engineering projects. This position involves conducting research, performing testing and analyzing materials with state-of-the art equipment and techniques (SEM, EDS, Metallography, Mechanical testing, thermal treatments and analysis), applies standard and custom testing protocols for the company products. Duties and Responsibilities:
+
+• Perform materials testing and comprehensive analysis for improving existing and newly implemented materials, processes, and technology
+
+• Develop materials characterization techniques that enhance product performance and manufacturing sustainability
+
+• Perform materials analysis and properties characterization, prepare technical reports and documentation. Present findings and test results to internal stakeholders
+
+• Analyses and logging the results of laboratory tests, including mechanical, chemical, metallographic and corrosion
+
+• Perform thorough process and product failure analysis related to materials and their processing
+
+• Provide support to other departments related to material choice and properties
+
+• Technical support of Materials Lab. maintenance Knowledge, Skills and Abilities:
+
+• Knowledge of materials characterization principles and techniques, understanding of standards utilized in metallurgical processes verification
+
+• Understanding of basic principles of samples preparation techniques, tracing the experimental flow and documenting the results including, but not limited by the following set of techniques: tensile testing, metallographic examination, thermal testing, metallographic examination
+
+• Knowledge of optical microscopy, SEM, spectroscopy methods of analysis
+
+• Knowledge of software tools for analysis, such as image analysis and statistical methods.
+
+• Understanding of quality control methodologies and approaches, international standards (ASTM, ISO, EN, etc.), testing and research lab metrology principles.
+
+• Attention and observance of the lab safety principles, where inorganic chemicals (e. g. acids, salts, bases) are used on a day-by-day basis
+
+• Analytical and problem-solving skills, with the ability to interpret data and provide actionable recommendations
+
+• Communication skills, with the ability to convey technical information to both technical and non-technical stakeholders Educational/Certification Requirement:- BSc degree in Material Science & Engineering, Metallurgy or another technically related discipline.- MSc is an advantage Experience Requirement:
+
+• At least 3 years of experience in the related field
+
+• Proven experience in materials testing, new materials development, manufacturing engineering, advanced manufacturing, process engineering, tooling or similar areas
+
+• Understanding of metallurgical processes, such as heat treatments, forging, casting and properties validation of a wide range of steels, nickel based super alloys, copper alloys, polymers and other materials
+
+• Professional experience in metallurgical testing equipment and techniques, preferably in an industrial or manufacturing testing lab
+
+• Experience in failure analysis, root cause investigation, and problem-solving methodologies related to metallurgical and devices failures
+
+• Good English both verbal and written Physical Demands and Working Conditions: This section is required for compliance with the Americans with Disabilities Acts (ADA)Work Environment:
+
+• Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Physical Demands:
+
+• Work may require the ability to lift 20-30 pounds infrequently. Environmental Exposure:
+
+• May involve exposure to moderate noise levels from lab equipment, printers, faxes, computers etc. Overnight Travel:
+
+• Work may require out-of-town travel depending upon assignment (training and meeting). Ultra Clean Technology is proud to be an equal-opportunity employer. We are committed to equal employment opportunity regardless of race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity and expression, marital status, and any other characteristic protected under laws and regulations.",accessibility@uct.com,https://www.linkedin.com/company/ultra-clean-technology,Ultra Clean Technology,https://s29.q4cdn.com/619069826/files/images/logo/14/UCT_UpdatedLogo_RGB@3Xnew.png,Semiconductor Manufacturing,1991,Public Company,http://www.uct.com,"Hayward, CA","UltraClean Holdings, Inc. (UCT) is a global leader in semiconductor fabrication support. Our Products Division provides improved design-to-delivery times for major subassemblies, advanced flow control, and high-precision manufacturing. Our Services Division offers tool chamber parts cleaning and coating, and micro-contamination analysis. UCT also provides pivotal production support for the power & energy, and process industries.",https://il.linkedin.com/jobs/view/metallurgist-engineer-at-ultra-clean-technology-4498967950,2027-03-08,,Metallurgist Engineer,"Join UCT and be part of the fastest-growing sector in the world! We indirectly touch every semiconductor chip that goes into every smartphone, smart car and device that uses artificial intelligence.This is a critical time for the semiconductor industry and for UCT - as technology evolves, we evolve with it. UCT is a diverse workplace where every talented employee is committed to continuous innovation, challenging the status quo and exceeding customer expectations. If you are a person with a relentless drive to succeed, a strong focus on quality with a passion for success -join us today! UCT is looking for a talented Metallurgistto join us in Israel! Job Summary: The Metallurgist is a specialized role responsible for providing materials hands-on evaluation and testing, supporting engineering projects. This position involves conducting research, performing testing and analyzing materials with state-of-the art equipment and techniques (SEM, EDS, Metallography, Mechanical testing, thermal treatments and analysis), applies standard and custom testing protocols for the company products. Duties and Responsibilities:
+• Perform materials testing and comprehensive analysis for improving existing and newly implemented materials, processes, and technology
+• Develop materials characterization techniques that enhance product performance and manufacturing sustainability
+• Perform materials analysis and properties characterization, prepare technical reports and documentation. Present findings and test results to internal stakeholders
+• Analyses and logging the results of laboratory tests, including mechanical, chemical, metallographic and corrosion
+• Perform thorough process and product failure analysis related to materials and their processing
+• Provide support to other departments related to material choice and properties
+• Technical support of Materials Lab. maintenance Knowledge, Skills and Abilities:
+• Knowledge of materials characterization principles and techniques, understanding of standards utilized in metallurgical processes verification
+• Understanding of basic principles of samples preparation techniques, tracing the experimental flow and documenting the results including, but not limited by the following set of techniques: tensile testing, metallographic examination, thermal testing, metallographic examination
+• Knowledge of optical microscopy, SEM, spectroscopy methods of analysis
+• Knowledge of software tools for analysis, such as image analysis and statistical methods.
+• Understanding of quality control methodologies and approaches, international standards (ASTM, ISO, EN, etc.), testing and research lab metrology principles.
+• Attention and observance of the lab safety principles, where inorganic chemicals (e. g. acids, salts, bases) are used on a day-by-day basis
+• Analytical and problem-solving skills, with the ability to interpret data and provide actionable recommendations
+• Communication skills, with the ability to convey technical information to both technical and non-technical stakeholders Educational/Certification Requirement:- BSc degree in Material Science & Engineering, Metallurgy or another technically related discipline.- MSc is an advantage Experience Requirement:
+• At least 3 years of experience in the related field
+• Proven experience in materials testing, new materials development, manufacturing engineering, advanced manufacturing, process engineering, tooling or similar areas
+• Understanding of metallurgical processes, such as heat treatments, forging, casting and properties validation of a wide range of steels, nickel based super alloys, copper alloys, polymers and other materials
+• Professional experience in metallurgical testing equipment and techniques, preferably in an industrial or manufacturing testing lab
+• Experience in failure analysis, root cause investigation, and problem-solving methodologies related to metallurgical and devices failures
+• Good English both verbal and written Physical Demands and Working Conditions: This section is required for compliance with the Americans with Disabilities Acts (ADA)Work Environment:
+• Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Physical Demands:
+• Work may require the ability to lift 20-30 pounds infrequently. Environmental Exposure:
+• May involve exposure to moderate noise levels from lab equipment, printers, faxes, computers etc. Overnight Travel:
+• Work may require out-of-town travel depending upon assignment (training and meeting). Ultra Clean Technology is proud to be an equal-opportunity employer. We are committed to equal employment opportunity regardless of race, color, national or ethnic origin, age, religion, disability, sexual orientation, gender, gender identity and expression, marital status, and any other characteristic protected under laws and regulations.",deep_careers_email,en,"Join UCT and be part of the fastest-growing sector in the world! We indirectly touch every semiconductor chip that goes into every smartphone, smart car and device that uses artificial intelligence.This is a critical…"
