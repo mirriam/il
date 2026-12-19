@@ -3693,3 +3693,174 @@ Snowflake delivers the AI Data Cloud — a global network where thousands of org
 86eaa0531dbaf55d,posted,2026-12-19T18:31:34.459542,39822,https://israel.mimusjobs.com/job/senior-software-engineer-b12cbe65779051d4/,Senior Software Engineer,Full Time,Professional Certification,6 - 10 Years,Kiryat Ono,Information Technology & Services,2026-10-29,2027-03-19,"Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing Saa S companies in history, we surpassed $3 B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities. The Role The Crossix Measurement Suite is the industry leader in healthcare marketing analytics. We de-identify large-scale healthcare datasets and transform them into actionable insights, allowing life sciences organizations to optimize how they reach and support patients. Crossix operates at the intersection of Big Data and Ad Tech. We combine the fast-paced delivery of a startup with the long-term security of a global leader. As a Senior Software Engineer, you will take a leading part in designing and building the infrastructure for connecting and analyzing huge, privacy-protected datasets in the cloud using Java, Spark, and other technologies, as well as mentoring team members. You will ship impactful code quickly while leveraging an advanced, world-class infrastructure. Our engineering philosophy prioritizes speed without compromising on quality. You will integrate into a lean and focused team with the encouragement to drive technical decisions and the accountability to execute. We value engineers/product managers who want to solve complex problems over following a rigid script, providing the space to influence architecture, delivery, and strategy. Leadership shares a clear vision of the future, ensuring every sprint contributes to a larger objective. By helping treatments reach the right people, we use our engineering expertise to improve the healthcare landscape and act in the best interest of the patient. What You'll Do You will build and scale our health data platform, connecting massive healthcare datasets while keeping them privacy-safe You will solve complex big data and distributed systems challenges using Java, Apache Spark, Spring, and cloud services such as AWS EMR across a multi-cloud environment (AWS, Azure, and GCP)You will take full end-to-end code and operational ownership of one or more core Data Platform scopes Design and develop platform capabilities for scalable data products tailored to enterprise customers Collaborate with product managers, software engineers, and Dev Ops engineers to gather requirements, create system and feature design documentation, and implement solutions across diverse environments Write server-side Java and Spring back-end code, leveraging Spark, various cloud services, and relational databases Partner with the production team to define solutions, monitor services, troubleshoot issues, and identify cost optimization opportunities Mentor and guide engineers on the team, supporting their day-to-day work and professional development Build and use monitoring infrastructure to track services, troubleshoot problems, and optimize performance, throughput, and costs Address privacy challenges to ensure the protection and confidentiality of consumer and patient data Leverage AI coding agents (such as Claude Code or similar tools) in daily development to accelerate delivery, testing, and refactoring while maintaining strict code quality and patient data privacy standards Requirements B. Sc. in Computer Science or equivalent 6+ years of experience in server-side Java programming and big data processing 4+ years of experience with one or more cloud platforms (AWS, Azure, GCP), including platform capabilities (e. g., storage, compute, queuing, and orchestration)Proven production experience with Apache Spark Skilled in system architecture and code design Strong analytical and troubleshooting skills Ability to deliver quickly with high quality Eager to learn, quick to ramp up, and driven by a strong sense of ownership Strong team player who collaborates effectively with product managers, SREs, and fellow engineers to continuously improve team practices Hands-on experience using AI coding agents (e. g., Claude Code or similar) in daily development, with strong engineering judgment in reviewing, testing, and ensuring the security of AI-generated code Proven production experience with the Spring framework Strong English communication skills Nice to Have Experience with CI/CD pipelines and Dev Ops/Ia C tools (e. g., Jenkins, Git Lab CI, Ansible, Terraform, Kubernetes), including modifying existing resources Background in healthcare data, privacy-preserving data processing, or regulatory compliance environments Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world. As an equal opportunity employer, Veeva is committed to fostering a culture of inclusion and growing a diverse workforce. Diversity makes us stronger. It comes in many forms. Gender, race, ethnicity, religion, politics, sexual orientation, age, disability and life experience shape us all into unique individuals. We value people for the individuals they are and the contributions they can bring to our teams. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva. com.",resource-tile-veeva-crossix-340x240@2x-1.png,https://www.linkedin.com/company/crossix-solutions,Veeva Crossix,https://www.veeva.com/wp-content/uploads/2025/08/resource-tile-veeva-crossix-340x240@2x-1.png,Information Technology & Services,,Public Company,http://www.veeva.com/crossix,"Pleasanton, CA","Veeva Crossix partners with top health brands to maximize media and marketing effectiveness through robust data analytics. Fueled by our privacy-by-design, patented SafeMine technology, Crossix connects the industry’s most comprehensive set of health and non-health data, covering more than 330 million lives in the United States. The Crossix Measurement Suite, our best-in-class, cloud-based platform, allows real-time measurement and optimization of complex, cross-channel media campaigns aimed at patients and healthcare professionals.
 
 Veeva Systems is based in Pleasanton, CA.",https://il.linkedin.com/jobs/view/senior-software-engineer-at-veeva-crossix-4502459015,2027-03-19,,Senior Software Engineer,"Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing Saa S companies in history, we surpassed $3 B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities. The Role The Crossix Measurement Suite is the industry leader in healthcare marketing analytics. We de-identify large-scale healthcare datasets and transform them into actionable insights, allowing life sciences organizations to optimize how they reach and support patients. Crossix operates at the intersection of Big Data and Ad Tech. We combine the fast-paced delivery of a startup with the long-term security of a global leader. As a Senior Software Engineer, you will take a leading part in designing and building the infrastructure for connecting and analyzing huge, privacy-protected datasets in the cloud using Java, Spark, and other technologies, as well as mentoring team members. You will ship impactful code quickly while leveraging an advanced, world-class infrastructure. Our engineering philosophy prioritizes speed without compromising on quality. You will integrate into a lean and focused team with the encouragement to drive technical decisions and the accountability to execute. We value engineers/product managers who want to solve complex problems over following a rigid script, providing the space to influence architecture, delivery, and strategy. Leadership shares a clear vision of the future, ensuring every sprint contributes to a larger objective. By helping treatments reach the right people, we use our engineering expertise to improve the healthcare landscape and act in the best interest of the patient. What You'll Do You will build and scale our health data platform, connecting massive healthcare datasets while keeping them privacy-safe You will solve complex big data and distributed systems challenges using Java, Apache Spark, Spring, and cloud services such as AWS EMR across a multi-cloud environment (AWS, Azure, and GCP)You will take full end-to-end code and operational ownership of one or more core Data Platform scopes Design and develop platform capabilities for scalable data products tailored to enterprise customers Collaborate with product managers, software engineers, and Dev Ops engineers to gather requirements, create system and feature design documentation, and implement solutions across diverse environments Write server-side Java and Spring back-end code, leveraging Spark, various cloud services, and relational databases Partner with the production team to define solutions, monitor services, troubleshoot issues, and identify cost optimization opportunities Mentor and guide engineers on the team, supporting their day-to-day work and professional development Build and use monitoring infrastructure to track services, troubleshoot problems, and optimize performance, throughput, and costs Address privacy challenges to ensure the protection and confidentiality of consumer and patient data Leverage AI coding agents (such as Claude Code or similar tools) in daily development to accelerate delivery, testing, and refactoring while maintaining strict code quality and patient data privacy standards Requirements B. Sc. in Computer Science or equivalent 6+ years of experience in server-side Java programming and big data processing 4+ years of experience with one or more cloud platforms (AWS, Azure, GCP), including platform capabilities (e. g., storage, compute, queuing, and orchestration)Proven production experience with Apache Spark Skilled in system architecture and code design Strong analytical and troubleshooting skills Ability to deliver quickly with high quality Eager to learn, quick to ramp up, and driven by a strong sense of ownership Strong team player who collaborates effectively with product managers, SREs, and fellow engineers to continuously improve team practices Hands-on experience using AI coding agents (e. g., Claude Code or similar) in daily development, with strong engineering judgment in reviewing, testing, and ensuring the security of AI-generated code Proven production experience with the Spring framework Strong English communication skills Nice to Have Experience with CI/CD pipelines and Dev Ops/Ia C tools (e. g., Jenkins, Git Lab CI, Ansible, Terraform, Kubernetes), including modifying existing resources Background in healthcare data, privacy-preserving data processing, or regulatory compliance environments Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world. As an equal opportunity employer, Veeva is committed to fostering a culture of inclusion and growing a diverse workforce. Diversity makes us stronger. It comes in many forms. Gender, race, ethnicity, religion, politics, sexual orientation, age, disability and life experience shape us all into unique individuals. We value people for the individuals they are and the contributions they can bring to our teams. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva. com.",deep_careers_email,en,"Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing Saa S companies in history, we surpassed…"
+fb49bb4a4c33838e,posted,2026-12-19T18:36:42.633742,39824,https://israel.mimusjobs.com/job/bim-coordinator-36149b3f8f11083a/,BIM Coordinator,Full Time,Master's Degree,6 - 10 Years,Kiryat Gat,Construction,2026-12-15,2027-03-19,"BIM Coordinator / 3 D Piping Designer – MEPAbout the role We are looking for an experienced BIM Coordinator / 3 D Piping Designer – MEP with 6+ years of experience in BIM, MEP coordination, piping design or 3 D plant design. You will have strong hands-on skills in Autodesk Plant 3 D, Revit, Navisworks and Auto CAD, and a practical understanding of MEP systems, piping, coordination, constructability, fabrication and site execution. We want more than a software operator. You should be able to look at a model and ask: ""Can this actually be fabricated, installed, accessed, maintained and constructed on site?""Key responsibilities.
+
+• Develop accurate 3 D MEP and piping models from P&IDs, GA drawings, engineering drawings, specifications and site information
+
+• Create and maintain Revit MEP models for piping, mechanical systems, equipment and related services
+
+• Develop Plant 3 D piping models based on P&IDs, equipment layouts and design requirements
+
+• Read and interpret P&IDs, GA drawings, equipment drawings, piping layouts and engineering documents
+
+• Model pipes, fittings, valves, equipment, supports and specialty components to the correct specifications
+
+• Ensure proper routing, elevations, clearances, accessibility and constructability
+
+• Perform model federation, clash detection and coordination using Navisworks Manage
+
+• Identify and resolve design, coordination, constructability and installation issues before fabrication or site execution
+
+• Prepare and review layouts, sections, isometrics, spool drawings and other BIM deliverables
+
+• Coordinate MEP models with structural, architectural, electrical, process and other disciplines
+
+• Update models for design changes, RFIs, site conditions, field measurements, point clouds and as-built information
+
+• Support the preparation of fabrication- and construction-ready models
+
+• Manage model revisions and make sure teams work from the latest approved information
+
+• Work with BIM 360 / Autodesk Construction Cloud (ACC) and other CDE and project information platforms
+
+• Take part in BIM coordination meetings and offer practical solutions to coordination issues
+
+• Support the BIM Manager/Lead in improving BIM standards, workflows, templates, libraries and coordination processes Required skills and experience
+
+• 6+ years of relevant experience in BIM, MEP coordination, piping design or 3 D plant design
+
+• Strong hands-on experience with Autodesk Plant 3 D
+
+• Good working knowledge of Autodesk Revit / Revit MEP
+
+• Strong experience with Navisworks Manage for coordination and clash detection
+
+• Good knowledge of Auto CAD and 2 D drafting
+
+• Experience with BIM 360 / Autodesk Construction Cloud (ACC)
+
+• Experience with Procore, Newforma, BIM Track or similar coordination platforms
+
+• Ability to work from P&IDs, GA drawings, equipment layouts and engineering drawings
+
+• Good understanding of piping systems, fittings, valves, supports, equipment and MEP services
+
+• Practical understanding of MEP coordination and constructability
+
+• Ability to identify clashes and, more importantly, develop workable solutions to resolve them BIM and coordination knowledge
+
+• Multidisciplinary BIM coordination and model federation
+
+• Understanding of LOD/LOI and model development requirements
+
+• BIM standards, naming conventions, model organisation and CDE workflows
+
+• Understanding of ISO 19650 principles (an advantage)
+
+• Experience coordinating piping, equipment, structural steel, supports and other MEP systems
+
+• Ability to tell the difference between design intent and actual fabrication and site requirements Additional advantages
+
+• Advance Steel experience
+
+• Point cloud and scan-to-BIM workflows
+
+• Experience with laser scanners, total stations or survey data (Trimble, Leica, FARO or similar)
+
+• Fabrication and piping spool workflows
+
+• Experience with steel structures, equipment supports, platforms and secondary steel
+
+• Knowledge of IFC / Open BIM workflows
+
+• Revit families and shared parameters
+
+• Basic knowledge of Dynamo or the Revit API
+
+• Experience on Intel projects, industrial, data centre, pharmaceutical, process plant or large-scale MEP projects Soft skills
+
+• Strong communication and coordination skills
+
+• Good problem-solving and analytical ability
+
+• Strong attention to detail
+
+• Ability to manage multiple priorities
+
+• Ability to work independently and within a multidisciplinary team
+
+• Proactive approach to spotting coordination and constructability issues
+
+• Good documentation and reporting skills
+
+• Willingness to learn new BIM technologies and workflows Software
+
+• Core BIM / design: Revit, Plant 3 D, Navisworks Manage, Auto CAD
+
+• CDE / project information: BIM 360 / ACC, Procore, Newforma, BIM Track
+
+• Structural / steel: Advance Steel
+
+• Additional advantage: Dynamo, Revit API, fabrication and spooling tools How to apply If you have the required experience and would like to join our team, please send your updated CV with a brief summary of your relevant BIM, MEP and piping experience. Please include details of your experience with Plant 3 D, Revit, Navisworks, BIM 360/ACC, Procore, Newforma and BIM Track, along with relevant project experience. Portfolio or project samples are welcome.",itzik.s@combegroup.com,https://www.linkedin.com/company/combe-group,Combe Group Israel,https://storage.googleapis.com/webydo-published-sites/A005672/images/img-3bdbf77ff4.jpg,Construction,1922,Self-Owned,http://www.combegroup.com,Hadera,"Combe Group | Smart Infrastructure for Sensitive Industries
+
+Since 1922, Combe has been engineering complex systems and delivering turnkey projects across critical sectors — from healthcare and microelectronics to food processing and advanced manufacturing.
+
+We specialize in planning, execution, and ongoing maintenance of infrastructure where precision, safety, and compliance are non-negotiable.
+Our group includes divisions focused on cleanroom systems, process piping, medical gases, and engineering for high-sensitivity environments — with proven capabilities across Israel.
+
+When infrastructure becomes mission-critical — we make it work.
+Phone: +972 4 612 0000",https://il.linkedin.com/jobs/view/bim-coordinator-at-combe-group-israel-4500925188,2027-03-19,,BIM Coordinator,"BIM Coordinator / 3 D Piping Designer – MEPAbout the role We are looking for an experienced BIM Coordinator / 3 D Piping Designer – MEP with 6+ years of experience in BIM, MEP coordination, piping design or 3 D plant design. You will have strong hands-on skills in Autodesk Plant 3 D, Revit, Navisworks and Auto CAD, and a practical understanding of MEP systems, piping, coordination, constructability, fabrication and site execution. We want more than a software operator. You should be able to look at a model and ask: ""Can this actually be fabricated, installed, accessed, maintained and constructed on site?""Key responsibilities.
+• Develop accurate 3 D MEP and piping models from P&IDs, GA drawings, engineering drawings, specifications and site information
+• Create and maintain Revit MEP models for piping, mechanical systems, equipment and related services
+• Develop Plant 3 D piping models based on P&IDs, equipment layouts and design requirements
+• Read and interpret P&IDs, GA drawings, equipment drawings, piping layouts and engineering documents
+• Model pipes, fittings, valves, equipment, supports and specialty components to the correct specifications
+• Ensure proper routing, elevations, clearances, accessibility and constructability
+• Perform model federation, clash detection and coordination using Navisworks Manage
+• Identify and resolve design, coordination, constructability and installation issues before fabrication or site execution
+• Prepare and review layouts, sections, isometrics, spool drawings and other BIM deliverables
+• Coordinate MEP models with structural, architectural, electrical, process and other disciplines
+• Update models for design changes, RFIs, site conditions, field measurements, point clouds and as-built information
+• Support the preparation of fabrication- and construction-ready models
+• Manage model revisions and make sure teams work from the latest approved information
+• Work with BIM 360 / Autodesk Construction Cloud (ACC) and other CDE and project information platforms
+• Take part in BIM coordination meetings and offer practical solutions to coordination issues
+• Support the BIM Manager/Lead in improving BIM standards, workflows, templates, libraries and coordination processes Required skills and experience
+• 6+ years of relevant experience in BIM, MEP coordination, piping design or 3 D plant design
+• Strong hands-on experience with Autodesk Plant 3 D
+• Good working knowledge of Autodesk Revit / Revit MEP
+• Strong experience with Navisworks Manage for coordination and clash detection
+• Good knowledge of Auto CAD and 2 D drafting
+• Experience with BIM 360 / Autodesk Construction Cloud (ACC)
+• Experience with Procore, Newforma, BIM Track or similar coordination platforms
+• Ability to work from P&IDs, GA drawings, equipment layouts and engineering drawings
+• Good understanding of piping systems, fittings, valves, supports, equipment and MEP services
+• Practical understanding of MEP coordination and constructability
+• Ability to identify clashes and, more importantly, develop workable solutions to resolve them BIM and coordination knowledge
+• Multidisciplinary BIM coordination and model federation
+• Understanding of LOD/LOI and model development requirements
+• BIM standards, naming conventions, model organisation and CDE workflows
+• Understanding of ISO 19650 principles (an advantage)
+• Experience coordinating piping, equipment, structural steel, supports and other MEP systems
+• Ability to tell the difference between design intent and actual fabrication and site requirements Additional advantages
+• Advance Steel experience
+• Point cloud and scan-to-BIM workflows
+• Experience with laser scanners, total stations or survey data (Trimble, Leica, FARO or similar)
+• Fabrication and piping spool workflows
+• Experience with steel structures, equipment supports, platforms and secondary steel
+• Knowledge of IFC / Open BIM workflows
+• Revit families and shared parameters
+• Basic knowledge of Dynamo or the Revit API
+• Experience on Intel projects, industrial, data centre, pharmaceutical, process plant or large-scale MEP projects Soft skills
+• Strong communication and coordination skills
+• Good problem-solving and analytical ability
+• Strong attention to detail
+• Ability to manage multiple priorities
+• Ability to work independently and within a multidisciplinary team
+• Proactive approach to spotting coordination and constructability issues
+• Good documentation and reporting skills
+• Willingness to learn new BIM technologies and workflows Software
+• Core BIM / design: Revit, Plant 3 D, Navisworks Manage, Auto CAD
+• CDE / project information: BIM 360 / ACC, Procore, Newforma, BIM Track
+• Structural / steel: Advance Steel
+• Additional advantage: Dynamo, Revit API, fabrication and spooling tools How to apply If you have the required experience and would like to join our team, please send your updated CV with a brief summary of your relevant BIM, MEP and piping experience. Please include details of your experience with Plant 3 D, Revit, Navisworks, BIM 360/ACC, Procore, Newforma and BIM Track, along with relevant project experience. Portfolio or project samples are welcome.",deep_job_page_url,en,"BIM Coordinator / 3 D Piping Designer – MEPAbout the role We are looking for an experienced BIM Coordinator / 3 D Piping Designer – MEP with 6+ years of experience in BIM, MEP coordination, piping design or 3 D plant…"
