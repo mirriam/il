@@ -5414,3 +5414,63 @@ HR as a Service: Providing essential HR functions and data intelligence (e.g., c
 Outplacement: Ensuring dignified and effective career transition services.
 
 Partner with Ethosia to secure the talent that will define your next decade of growth.",https://il.linkedin.com/jobs/view/design-verification-dv-team-leader-%E2%80%93-ai-inference-hardware-at-ethosia-4502595308,2027-03-20,,Design Verification (DV) Team Leader – AI Inference Hardware,"Description Description: We are seeking a highly technical, execution-focused Design Verification (DV) Team Leadto architect, lead, and drive the verification ecosystem for our custom AI inference platform. In this role, you will act as a player-coach—combining hands-on testbench development with the leadership needed to guide an agile team of verification engineers through critical block, So C, multi-die, and pre-silicon tape-out phases. Your mandate will focus on building robust, scalable verification environments to thoroughly validate high-throughput AI acceleration blocks, complex Network-on-Chip (No C) architectures, advanced chiplet technologies, and bleeding-edge data center peripherals. Working in a tight-knit startup environment, you will collaborate closely with silicon architects, So C integration teams, and physical design groups to ensure first-time-right silicon for complex LLM and generative AI workloads at scale. Key Responsibilities: Technical Leadership & Execution: Lead, mentor, and scale an agile team of DV engineers. Define verification milestones, assign tasks, conduct code reviews, and establish rigorous quality bars to ensure the design meets strict tape-out deadlines. Verification Architecture & Testbench Development: Maintain a strong hands-on presence by architecting and developing scalable, modular verification environments at both block and top-level So C stages using UVM (Universal Verification Methodology) and System Verilog. Advanced Interface & Protocol Validation: Drive the strategy to completely verify complex multi-die configurations and next-generation high-speed data center peripherals: Multi-Die / Chiplet: Validate low-latency, high-bandwidth streaming configurations using UCIe (Universal Chiplet Interconnect Express)or Bunch of Wires (Bo W) protocols. Networking & Peripherals: Verify ultra-high-speed network fabrics (100 G / 400 G / 800 G / 1. 6 T Ethernet) and bleeding-edge host interfaces (PCIe Gen 5 / Gen 6 / Gen 7). Memory Subsystems: Verify complex interactions with modern memory subsystems including DDR, LPDDR 6, LPDDR 6 x, and HBM. Coverage Closure & Methodology: Define comprehensive, assertion-based verification (SVA) plans. Drive constrained-random testing, functional coverage definition, and code coverage closure to eliminate architectural and design bugs. Hardware-Software Verification Alignment: Partner with embedded software and compilation teams to enable early co-verification using emulation platforms or C/C++ reference models to validate true AI workload execution streams. Requirements: Education & Experience: Bachelor’s or Master’s degree in Electrical/Computer Engineering or a related field, with 7+ years of hands-on ASIC/So C verification experience, including 2+ years leading or mentoring engineers. Expert UVM/System Verilog Proficiency: Deep architectural mastery of advanced UVM, constrained-random verification, interface checkers, and VIP (Verification IP) integration. Protocol & Packaging Domain Knowledge: Direct experience verifying complex, high-throughput systems including UCIe, ultra-fast Ethernet (up to 1. 6 T), PCIe Gen 5/6, and high-density memory spaces (LPDDR 6/HBM). AI Compute Cluster Awareness: Strong understanding of verification patterns required for multi-dimensional execution setups (such as matrix-multiplication blocks, tensor units, and asynchronous data paths). Startup Mentality: Exceptional capability to thrive in a fast-paced startup environment. A pragmatic manager who knows how to balance absolute verification coverage with aggressive commercial tape-out timelines. EDA Simulation Tools: Advanced familiarity with industry-standard EDA simulation and debug suites (such as Synopsys VCS/Verdi, Cadence Xcelium, or Siemens Questa).",fallback_website,en,"Description Description: We are seeking a highly technical, execution-focused Design Verification (DV) Team Leadto architect, lead, and drive the verification ecosystem for our custom AI inference platform. In this…"
+9758421a6973ac1c,posted,2026-12-20T23:25:46.070407,40239,https://israel.mimusjobs.com/job/system-engineer-b6444a5e49016dc1/,System Engineer,Full Time,Bachelor's Degree,,Netanya,Engineering,2026-05-29,2027-03-20,"🚀We’re Hiring | System Engineer | Netanya For aleading defense company in Netanya, we’re looking for an experienced System Engineerto join the development of complex, multidisciplinary systems and take a key role throughout the full system lifecycle. What you’ll do:
+
+• Define system architecture, characteristics and technical requirements
+
+• Write, manage and maintain system-level requirements
+
+• Participate in and lead design reviews
+
+• Take an active part in system integration and testing processes
+
+• Work closely with multidisciplinary development and integration teams
+
+• Guide and monitor internal and external subcontractors
+
+• Interface with customers and support engineering activities throughout the project lifecycle What we’re looking for:
+
+• Bsc in Electrical Engineering / Mechanical Engineering / Avionics Engineering
+
+• Experience in System Engineeringand leading engineering processes
+
+• Strong system-level thinking with the ability to dive into technical details
+
+• Excellent communication skills and ability to work with multidisciplinary teams and customers
+
+• High-level English
+
+• Willingness to travel abroad Advantages:
+
+• Background in IDF technological units such as MASHA 7000, RAPAT, C 4 I, or previous experience in thedefense industry
+
+• Experience in platform development, radio systems and/or communication networks
+
+• Experience writing technical specifications and manuals📍Location: Netanya Looking for your next challenge in Systems Engineering? This is an opportunity to influence system architecture, lead engineering processes and work on advanced multidisciplinary defense systems.📩 Send me your CV",https://www.korentec.co.il,https://il.linkedin.com/company/korentec,Yael Korentec Technologies,https://media.licdn.com/dms/image/v2/D4D0BAQFq2n4jjN5FiA/company-logo_200_200/B4DZ87.GThIEAQ-/0/1783417562601/korentec_logo?e=2147483647&v=beta&t=3RhudVW4tButB9tgkDdCgxYr3QKnUISL1gLfqKeFHDc,,,,https://www.korentec.co.il/,,"Korentec is a well-established software house, excels in developing software in the fields of: 
+Web, Client/server side, PC Applications, Devops, Cloud, Real Time & IOT, AI & Big Data, C4I, and System Architecture.
+Each field is led by one of our one-of-a-kind experts, delivering our knowledge to build software with hundreds of clients and partners.
+
+How we work with R&D teams?
+- We use flexible engagement models that we've developed based on our vast experience. This allows us to work closely with any type of R&D team, whether it's a startup or a corporation. 
+
+- We see people first! We are experts in matching the right solution to the specific project and most importantly- to the people behind it. 
+
+- We deliver, on time. 
+
+Contact us to learn more on how we can help.",https://il.linkedin.com/jobs/view/system-engineer-at-yael-korentec-technologies-4496472752,2027-03-20,,System Engineer,"🚀We’re Hiring | System Engineer | Netanya For aleading defense company in Netanya, we’re looking for an experienced System Engineerto join the development of complex, multidisciplinary systems and take a key role throughout the full system lifecycle. What you’ll do:
+• Define system architecture, characteristics and technical requirements
+• Write, manage and maintain system-level requirements
+• Participate in and lead design reviews
+• Take an active part in system integration and testing processes
+• Work closely with multidisciplinary development and integration teams
+• Guide and monitor internal and external subcontractors
+• Interface with customers and support engineering activities throughout the project lifecycle What we’re looking for:
+• Bsc in Electrical Engineering / Mechanical Engineering / Avionics Engineering
+• Experience in System Engineeringand leading engineering processes
+• Strong system-level thinking with the ability to dive into technical details
+• Excellent communication skills and ability to work with multidisciplinary teams and customers
+• High-level English
+• Willingness to travel abroad Advantages:
+• Background in IDF technological units such as MASHA 7000, RAPAT, C 4 I, or previous experience in thedefense industry
+• Experience in platform development, radio systems and/or communication networks
+• Experience writing technical specifications and manuals📍Location: Netanya Looking for your next challenge in Systems Engineering? This is an opportunity to influence system architecture, lead engineering processes and work on advanced multidisciplinary defense systems.📩 Send me your CV",fallback_website,en,"🚀We’re Hiring | System Engineer | Netanya For aleading defense company in Netanya, we’re looking for an experienced System Engineerto join the development of complex, multidisciplinary systems and take a key role…"
