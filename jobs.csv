@@ -935,3 +935,73 @@ Outplacement: Ensuring dignified and effective career transition services.
 
 Partner with Ethosia to secure the talent that will define your next decade of growth.",https://il.linkedin.com/jobs/view/senior-hardware-hw-board-design-engineer-%E2%80%93-data-center-cloud-ai-systems-at-ethosia-4501663291,2027-03-22,
 "Senior AI Engineer, Auto- Ontology",Full-time,,10+ Years,Yokneam Ilit,Computer Hardware Manufacturing,2026-12-17,2027-03-22,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. What if an AI agent could understand a company’s data as deeply as its best analyst? An analytics agent can generate syntactically valid query and still answer the wrong question if it lacks shared business meaning, like how revenue is calculated, which join paths are valid, or whether the requested metric even exists in the database. As part of the NVIDIA Agent Knowledge Foundation, the Auto-Ontology team builds an open-source toolkit that automatically infers, compiles, and maintains an ontology layer from enterprise data. As a Senior AI Engineer on our team, you will own core AI and agentic architectures, push the frontier on public benchmarks, contribute to training NVIDIA’s own foundation models, and help grow a thriving open-source community. What You Will Be Doing Ontology Generation & Refinement Pipelines: Build and implement algorithms that use large language models to automatically infer, refine, and version business ontologies—entities, metrics, relationships, and source mappings, from both structured sources (databases, warehouses, schemas, query logs) and unstructured sources (documents, PDFs, wikis, tickets, code, logs). Agentic Reasoning & Tool-Use Architecture: Build and optimize our Re Act-based data and analytics agents (exposed via MCP and REST), improving multi-step reasoning, retrieval grounding, answerability detection, and accuracy-vs.-latency/token trade-offs. Model Post-Training & RL Environments: Collaborate with NVIDIA model and research teams to curate high-signal agent trajectories, build synthetic data pipelines, and develop RL environments that improve NVIDIA models on structured data reasoning and tool use. Evaluation Science & Benchmark Leadership: Own deterministic evaluation harnesses and controlled studies measuring ontology-grounded vs. schema-only performance. Compete on public leaderboards such as BIRD-Interact and BEAVER, systematically diagnose failure modes across prompts, retrieval, and semantic models, and drive measurable accuracy gains with every release. Interoperability & Ecosystem Integration: Advance portable semantic standards (such as Apache Ossie) so business definitions move cleanly across platforms, and build integrations with broader NVIDIA Agent Knowledge Foundation technologies (including Nemotron Retriever, cu Opt, and Kumo) as well as enterprise partner stacks. Open-Source & Technical Leadership: Actively shape our open-source ecosystem by authoring design proposals, reviewing PRs, shipping releases, and engaging with external contributors, while mentoring fellow engineers and raising the team's bar for AI engineering rigor. What We Need To See B. Sc. in Computer Science, Data Science, Artificial Intelligence, or a related field, or practical experience equivalent to this education. 12+ years of total experience, 8 years of hands-on experience designing, building, and deploying production AI/ML or applied LLM systems, backed by strong software engineering fundamentals. Expert-level proficiency in Python (including async workflows and modern API/service development) and deep fluency in SQL, relational database internals, and enterprise data modeling. Familiarity with Lang Chain components and graph frameworks such as Lang Graph. Consistent track record architecting production LLM-based agents—specifically Re Act-style tool-calling loops, structured outputs, context management, retrieval grounding, guardrails, and cost/latency optimization. Strong empirical engineering mentality: proven experience building rigorous evaluation harnesses, conducting error analysis, and translating qualitative failure modes into systematic improvements. Clear communication skills and the ability to thrive in a high-ownership, collaborative, open-source-first environment. Ways To Stand Out From The Crowd M. Sc. or Ph. D. in AI, Machine Learning, NLP, or an associated field, or equivalent experience demonstrated through a strong track record of publications and open-source AI contributions. Hands-on experience with LLM post-training, fine-tuning, or reinforcement learning for tool-using agents (e. g., SFT, DPO, RLVR, trajectory curation, or RL evaluation environments). Deep familiarity with ontologies, knowledge graphs, or semantic layers (such as RDF/OWL, dbt Semantic Layer, metric stores, or Apache Ossie) and text-to-SQL architectures. Demonstrated results on public text-to-SQL or agentic benchmarks (e. g., BIRD, BIRD-Interact, Spider, or BEAVER). Experience extracting structured knowledge from unstructured data (document parsing, entity/relation extraction, entity resolution) and building with the Model Context Protocol (MCP). We offer highly competitive compensation, comprehensive benefits, and the opportunity to work alongside some of the world’s top AI engineers and researchers on open-source software measured in public. You will have the autonomy, compute, and platform to define how AI understands enterprise data at scale. NVIDIA is committed to fostering a diverse work environment and is proud to be an equal opportunity employer. We value diversity and do not discriminate on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status, or any other characteristic protected by law. If you need a reasonable accommodation during the application or interview process, let us know and we will gladly work with you. Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www. nvidiabenefits. com/, , JR 2031866.",http://www.nvidia.com/careers,https://www.linkedin.com/company/nvidia,NVIDIA,https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/nvidia-brochure/images/nvidia-logo-black.svg,Computer Hardware Manufacturing,1993,Public Company,http://www.nvidia.com,"Santa Clara, CA","Since its founding in 1993, NVIDIA (NASDAQ: NVDA) has been a pioneer in accelerated computing. The company’s invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined computer graphics, ignited the era of modern AI and is fueling the creation of the metaverse. NVIDIA is now a full-stack computing company with data-center-scale offerings that are reshaping industry.",https://il.linkedin.com/jobs/view/senior-ai-engineer-auto-ontology-at-nvidia-4502346242,2027-03-22,
+Application Engineer,Full-time,Master's Degree,3 - 5 Years,West Jerusalem,Customer Service,2026-12-18,2027-03-22,"We are looking for a highly skilled and customer-oriented Application Engineer tojoin our client’s team in Israel. This position bridges the gap between engineering, product, and customer success and support. The ideal candidate will become an expert inour testing and inspection systems for Micro LED and silicon photonicsapplications, working closely with customers to ensure successful deployment, operation, and customer satisfaction. This is a hybrid technical and customer-facing role requiring strong problem-solvingability, communication skills, and a willingness to travel extensively. Key Responsibilities.
+
+• Develop a deep technical understanding of the company’s Micro LEDsystems, including hardware, software, and customer process capabilities.
+
+• Serve as a primary technical liaison between the company and customerengineering teams.
+
+• Support customer evaluations, testing, and ramp-up at both HQ andcustomer sites.
+
+• Provide on-site and remote application support, ensuring optimal systemperformance and customer satisfaction.
+
+• Conduct technical training and knowledge transfer for customer engineersand In Ziv teams.
+
+• Troubleshoot application-related issues and coordinate with R&D, fieldservice, and product teams for resolution.
+
+• Act as the ""voice of the customer"" internally, providing feedback to driveproduct improvements and roadmap alignment.
+
+• Cultivate smooth channels of communication between the customer and In Ziv, and oversee ongoing customer requests, to ensure excellent logisticalsupport and customer success.
+
+• Build strong, long-term trust-based relationships with key customerstakeholders.
+
+• Lead and support system demonstrations, proof-of-concept evaluations, new process development, and machine acceptance testing. Required Qualifications
+
+• Bachelor’s or Master’s degree in Physics, Electrical Engineering, Materials Science, Mechatronics, or related field.
+
+• 3+ years of experience in an applications, process, or customer-facingengineering role in the semiconductor or display equipment industry.
+
+• Strong knowledge of capital equipment systems, automation, motioncontrol, optics, or inspection systems.
+
+• Excellent communication skills, both written and verbal- able to simplifycomplex concepts for diverse audiences.
+
+• Strong interpersonal skills and customer empathy- able to build rapport andcredibility with engineers, managers, and executives.
+
+• Willingness to travel internationally (~20-30%) and spend extended periodsabroad.
+
+• Ability to work across cultures and time zones with global customers andteams.
+
+• Proficiency in English; proficiency in additional languages (especially Koreanor Mandarin Chinese) is a strong plus.
+
+• Hands on capability. Preferred Experience
+
+• Background in Micro LED, OLED, LCD, or semiconductor back-endapplications.
+
+• Experience with display metrology, AOI systems, or process integration.
+
+• Familiarity with Asian display makers and fab environments.
+
+• Prior experience living or working in Asia (especially Korea) is a plus.",http://www.ethosia.co.il/careers,https://il.linkedin.com/company/ethosia,Ethosia,https://media.licdn.com/dms/image/v2/C560BAQFQWG7EOZgEfg/company-logo_200_200/company-logo_200_200/0/1630592640706/ethosia_logo?e=2147483647&v=beta&t=AloObV64pZS_9dVBQyKg9zGTjl7d0Zmkm9wwtbO6Qz0,,,,http://www.ethosia.co.il,,"Ethosia: Intelligent Talent Solutions, Human Driven Results.
+Ethosia is the specialized talent company built for the future of work. Since 2001, we have pioneered connecting top human potential with organizational success by fusing cutting-edge AI technology with deep human expertise.
+
+We specialize in securing the talent that drives global innovation, focusing intensely on the Hi-Tech, Bio-Tech, Financial, and Manufacturing sectors. This dual approach AI acceleration and human specialization has established us as the leading professional recruitment agency in Israel for these critical industries.
+
+Core Strategic Value: The AI-Human Hybrid Model
+Our hiring process is defined by this powerful hybrid model. Our proprietary AI platform processes vast market data, identifies patterns, and handles repetitive tasks, dramatically improving efficiency. This frees our human experts to focus on crucial, nuanced elements: cultural fit, motivation, and complex negotiation.
+
+This synergy delivers unprecedented results for our clients:
+Time to Hire is cut by 60%.
+Hiring Quality is significantly improved.
+Overall Hiring Costs are reduced by 45%.
+
+Our Comprehensive Talent Solutions
+We partner with organizations to offer a full spectrum of strategic human capital services:
+Executive Search: Filling senior and specialized positions (including C-level, R&D, and global roles) by Ethosia First - www.ethosiafirst.com
+RPO: Managing your entire end-to-end recruitment function, powered by our AI platform.
+Outsourcing: Providing flexible, high-quality human capital solutions for specific projects.
+HR as a Service: Providing essential HR functions and data intelligence (e.g., compensation, performance insights) delivered through our AI platform.
+Outplacement: Ensuring dignified and effective career transition services.
+
+Partner with Ethosia to secure the talent that will define your next decade of growth.",https://il.linkedin.com/jobs/view/application-engineer-at-ethosia-4503186016,2027-03-22,"‏29,500.00 ₪
+ -
+ ‏34,400.00 ₪"
