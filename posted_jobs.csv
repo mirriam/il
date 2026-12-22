@@ -1,4 +1,33 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Physical Design Engineer,Full-time,Bachelor's Degree,3 - 5 Years,Herzliya,Information Technology,2026-11-30,2027-03-22,"Nuvoton Israel is a leading supplier of So Cs, microcontrollers and security hardware solutions for tier-1 customers in the computing and server business. A self-contained design center, spanning from product management, system and chip architecture, through design, software development, system engineering and production. The group works closely with major customers, primarily key US Based OEMs in the computing and cloud space, to develop semi-custom, innovative solutions for a wide range of application platforms. For the Physical design department, we are looking for anexperienced Backend/PD Engineerto join our team in Herzliya! As a Physical Design engineer, you will take a significant part of the full chip implementation flow, from RTL to GDS. You will be responsible for Floorplan, Synthesis, DFT insertion, Place & Route, STA, EM/IR, ECO, and more. Note that we are using Synopsys flow. Requirements:
+
+• BSc. in Electrical engineering from a leading academic institution
+
+• 3+ years of experience in ASIC Backend design
+
+• Experience with RTL to GDSII full flow implementation
+
+• Experience with small geometry process nodes (12 nm and below) - Advantage
+
+• Experience in chip synthesis – Must (Synopsys Fusion-Compiler)
+
+• Experience in chip level timing constraints development - Must
+
+• Familiarity with advanced DFT flows & tools - Advantage
+
+• Experience in Pn R tool and flows - Must (Synopsys Fusion-Compiler)
+
+• Experience in STA Signoff and ECO implementation - Must
+
+• Familiarity with IR drop flows and tools - Advantage
+
+• Familiarity with logic equivalence tools - Advantage
+
+• Familiarity with low-power / UPF concepts and flows – Advantage
+
+• Familiarity with physical signoff (LVS/DRC/ANT/ERC/PERC) concepts and tools - Advantage Why Nuvoton Israel? Join a global semiconductor leader with an agile, tight-knit R&D center in Herzliya. We offer complex technological challenges at the heart of modern cloud and server infrastructure, real project ownership from block to full-chip, and a supportive hybrid work environment.",http://www.nuvoton.co.il/careers,https://il.linkedin.com/company/nuvoton-technology-israel-ltd,Nuvoton Technology Israel Ltd,https://media.licdn.com/dms/image/v2/C4D0BAQEUigJaj9WDvg/company-logo_200_200/company-logo_200_200/0/1630546907330/nuvoton_technology_israel_ltd_logo?e=2147483647&v=beta&t=Si_EdvToo3ff4HFe68yf8edeCIEgi7q7nICnb7T7Ixg,,,,http://www.nuvoton.co.il,,"Nuvoton Israel, Nuvoton Corporation’s R&D center in Israel, specializes in developing innovative microcontroller chip solutions that focus on managing the resiliency, reliability and security of cloud and personal computing platforms, for which Nuvoton is a leading chip supplier.
+Nuvoton Israel works closely with major customers, primarily Tier-1 companies, in the cloud and personal computing space, to develop customized, innovative solutions for a wide range of application platforms. It incorporates flexible technology, advanced design capabilities, integration of digital and analog technologies and sophisticated software, embedded and other, to develop products of outstanding cost-performance, thus enabling its customers to produce secure, resilient and cost-effective systems.
+Nuvoton Technology Israel Ltd. (“Nuvoton Israel“), located in Hertzliah Pituah, is a wholly-owned subsidiary of Nuvoton Technology Corporation, a publicly owned semiconductor solution provider based in Taiwan and listed on the Taiwan Stock Exchange. The history of Nuvoton Israel dates back to the grassroots of the Israeli semiconductor industry in the 1970s, when it was established as the Israeli R&D center of National Semiconductor Corporation. In 2005 the design center was acquired by Winbond Electronics and was later spun off as Nuvoton Corporation. It is currently Nuvoton’s largest design center outside of Taiwan.",https://il.linkedin.com/jobs/view/physical-design-engineer-at-nuvoton-technology-israel-ltd-4491132458,2027-03-22,
 Senior Computer Vision Researcher - JB-797,Full-time,Master's Degree,3 - 5 Years,"Tel Aviv District, Israel",Information Technology,2026-07-06,2027-03-22,"Our mission is to help businesses grow by leveraging modern technology and creating a digital future for our customers. We’re looking for a brilliant and highly experienced Computer Vision Researcher to join our core R&D team. In this role, you will lead the research, design, and deployment of cutting-edge computer vision models and machine learning algorithms. You will solve complex visual understanding problems, push the boundaries of technology, and directly impact our product capabilities. Key Responsibilities Research, design, and implement state-of-the-art computer vision and deep learning models to solve complex, real-world visual challenges. Own the full life cycle of algorithm development, from exploratory data analysis and literature review to training, optimization, and validation. Act as a subject matter expert in computer vision, keeping the team up to date with the latest academic publications and industry advancements. Work closely with data engineers, software teams, and product managers to successfully integrate advanced algorithms into production systems. Requirements Master’s degree (M. Sc.) or Ph. D. (preferred) in Computer Science, Data Science, Electrical Engineering, or a closely related quantitative field with a focus on AI/CV. Minimum of 8 years of professional industry experience in Machine Learning / Deep Learning – Must. At least 5 years of dedicated experience specifically focused on Image Processing and Computer Vision – Must. Proficient in Python and industry-standard deep learning frameworks (e. g., Py Torch, Tensor Flow) along with specialized CV libraries (e. g., Open CV). Advantages (Nice to Have)A proven track record of published papers in top-tier AI/CV conferences (e. g., CVPR, ICCV, ECCV, Neur IPS). Experience with generative AI for images/video, multi-modal architectures, or video analytics. Experience optimizing models for edge devices or real-time performance constraints.",https://nexttech.pwc.co.il,https://il.linkedin.com/company/pwc-digital-technology-services,PwC | NEXT Technology Solutions,https://media.licdn.com/dms/image/v2/D4D0BAQGPbFflQgZB9w/company-logo_200_200/B4DZfKKPtLHMAQ-/0/1751443373458/pwc_digital_technology_services_logo?e=2147483647&v=beta&t=0clFVA9xpXiWBcQHRmA7syBJ9WNhd1N0wArXZ0LDTBw,,,,https://nexttech.pwc.co.il,,"PwC Digital Technology Service is a subsidiary of PwC advisory israel, Specializing in Cyber security, Cloud services and Business Innovation processes.
 
 Our mission is to grow your business digitally by connecting technology & cyber security directly to business outcomes.",https://il.linkedin.com/jobs/view/senior-computer-vision-researcher-jb-797-at-pwc-next-technology-solutions-4504818207,2027-03-22,
@@ -3372,21 +3401,3 @@ The bank has over 260 full-service branches, eight regional business centers, an
 Together with the growth of direct banking interaction through the web, automated self-service machines and call centers, the Bank also promotes interpersonal contact, and the potential it offers for cross-selling, relationship-building and customer loyalty.
 
 The Bank is committed to an active, leading role in the community and contributes generously through educational, social and cultural projects.",https://il.linkedin.com/jobs/view/cyber-risk-management-specialist-3181-at-bank-hapoalim-%D7%91%D7%A0%D7%A7-%D7%94%D7%A4%D7%95%D7%A2%D7%9C%D7%99%D7%9D-4500975740,2027-03-19,
-Bookkeeper,Full-time,,3 - 5 Years,Tel Aviv-Yafo,Finance & Accounting,2026-12-15,2027-03-19,"K-Logic, one of Israel’s leading digital agencies and a leader in data-driven creative, is looking for a detail-oriented and motivated Bookkeeper to join our Finance team. This is an excellent opportunity to gain hands-on experience, develop professionally, and become part of a dynamic company operating at the intersection of technology, data, and creative. Responsibilities: What You’ll Be Doing Process and record supplier and customer invoices accurately and on time Perform bank and credit card reconciliations Support accounts payable and accounts receivable processes Maintain accurate financial records and documentation Work closely with internal teams, suppliers, and customers Support the Finance team with ongoing financial and administrative tasks Requirements: What We’re Looking For Certified Bookkeeper – Levels 1+2 At least 3 years of bookkeeping experience Experience working with Priority - A must!!! Experience in a digital, advertising, or fast-paced business environment Strong proficiency in Excel and Microsoft Office Excellent organizational skills and attention to details Ability to manage multiple tasks and meet deadlines - Very important! A proactive, responsible, and service-oriented approach Strong interpersonal skills and the ability to work effectively as part of a team Native or fluent Hebrew – required Working knowledge of written English (emails and invoices only - no spoken English required).",office@k.co.il,https://il.linkedin.com/company/k-logic,K Logic,https://www.k.co.il/wp-content/themes/klogic/images/logo.svg,Retail & E-commerce,,,http://www.k.co.il,1 Strategize Every great plan requires thorough research and planning to be effective. Our first,"Founded in 2006, K Logic is a full-stack digital marketing agency that fuses together cutting-edge technology with innovative marketing solutions to revolutionize how brands and businesses communicate with their consumers. We serve both local and global markets with clients ranging from B2C to B2B from large enterprises to innovative startups. 
-
-Our philosophy is simple: we provide media solutions that consumers actually want to interact with, while generating quantifiable results for our clients. 
-
-We employ over 80 brilliant, unique minds that are constantly seeking to bring the digital future into our clients' hands, today. Optimization, transparency, and an unwavering commitment to results continue to serve as the driving force of our digital marketing revolution.
- 
-Our services include:
-
- - Strategic Planning
- - SEO & UX
- - Performance Media Optimization
- - Analytics & Data
- - Creative Content
- - Social Media Management 
- - Marketing Automation
- - Mobile 
- - MarTech
-Phone: +972 3-6253333",https://il.linkedin.com/jobs/view/bookkeeper-at-k-logic-4500931048,2027-03-19,
