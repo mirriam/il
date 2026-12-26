@@ -1,4 +1,44 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Avionics System Engineer,Full-time,,1 - 2 Years,Beer Yaakov,Information Technology,2026-12-17,2027-03-26,"A leading defense company is seeking a System Engineerfor a key role involving multidisciplinary products and complex systems, from definition through integration, testing, and deployment across various projects. Key Responsibilities:
+
+• Define, develop, and manage system requirements for products and complex systems
+
+• Design system architecture and perform detailed system design
+
+• Manage product roadmaps and lead full review and development processes
+
+• Write requirement documents, ICDs, design documents, procedures, and test plans
+
+• Define and execute system integration activities and system-level tests
+
+• Support development processes, technical reviews, and product implementation across projects
+
+• Troubleshoot system-level issues and provide engineering support throughout the product lifecycle Job Requirements:
+
+• B. Sc. in Electrical Engineering, Electronics, Software Engineering, or Computer Science
+
+• At least 2 years of experience as a System Engineer in multidisciplinary systems – Must
+
+• Experience in system requirements management and engineering documentation
+
+• Experience with airborne systems / avionics / cyber security / simulation - advantage
+
+• Experience in Hardware / Embedded / Software development – advantage
+
+• Familiarity with communication protocols, networking, or cryptography – advantage
+
+• Technical leadership skills and ability to work with multiple interfaces",https://www.korentec.co.il,https://il.linkedin.com/company/korentec,Yael Korentec Technologies,https://media.licdn.com/dms/image/v2/D4D0BAQFq2n4jjN5FiA/company-logo_200_200/B4DZ87.GThIEAQ-/0/1783417562601/korentec_logo?e=2147483647&v=beta&t=3RhudVW4tButB9tgkDdCgxYr3QKnUISL1gLfqKeFHDc,,,,https://www.korentec.co.il/,,"Korentec is a well-established software house, excels in developing software in the fields of: 
+Web, Client/server side, PC Applications, Devops, Cloud, Real Time & IOT, AI & Big Data, C4I, and System Architecture.
+Each field is led by one of our one-of-a-kind experts, delivering our knowledge to build software with hundreds of clients and partners.
+
+How we work with R&D teams?
+- We use flexible engagement models that we've developed based on our vast experience. This allows us to work closely with any type of R&D team, whether it's a startup or a corporation. 
+
+- We see people first! We are experts in matching the right solution to the specific project and most importantly- to the people behind it. 
+
+- We deliver, on time. 
+
+Contact us to learn more on how we can help.",https://il.linkedin.com/jobs/view/avionics-system-engineer-at-yael-korentec-technologies-4504569413,2027-03-26,
 Antenna Engineer,Full-time,,6 - 10 Years,Ashdod,Administration & Operations,2026-11-05,2027-03-26,"The Airborne Systems Plant within ELTA Systems is looking for a Antenna Engineer for the Space Directorate. The Role Includes Leading the design and development of space antennas. Participating in engineering and design processes from the initial design phase through production. Developing antennas for a variety of space projects. Defining requirements for systems and subsystems. Troubleshooting and resolving hardware-related issues. What We’re Looking For M. Sc. in Electrical & Electronics Engineering or Physics – mandatory. 10+ years of experience in antenna development, including phased-array antennas – mandatory. Knowledge and experience in RF. Strong leadership and team engagement capabilities. High-level English proficiency. About the Role & ELTA Systems We invite you to take part in fascinating, innovative, and challenging space projects that require an understanding of the space environment, satellite orbits, and satellite communication systems. The position is based at ELTA Systems, a global technological leader in radar, signal intelligence, electronic warfare, communications, and integrated systems, and is considered Israel’s center of excellence for intelligence and radar technologies. Join a dynamic and challenging development environment at the forefront of global space technology, including work in clean rooms and opportunities to conduct research and contribute to cutting-edge projects.",http://www.iai.co.il/2013/22031-en/homepage.aspx,https://il.linkedin.com/company/iai,IAI - Israel Aerospace Industries,https://media.licdn.com/dms/image/v2/D4D0BAQEqphKdN-tQ2Q/company-logo_200_200/B4DZX6fKsUHAAI-/0/1743664230552/iai_logo?e=2147483647&v=beta&t=VtaL9AxR0k1jkxYZOUNTFufPbVk3IR-uUeE4Ac2dVTA,,,,http://www.iai.co.il/2013/22031-en/homepage.aspx,,"Israel Aerospace Industries Ltd. (IAI) is Israel’s largest aerospace and defense company specializing in developing and manufacturing advanced, state-of-the-art systems for air, space, sea, land, cyber and homeland security.
 
 Over the past 60 years IAI delivered, supplied and supported advanced systems for the Israeli Ministry of Defense as well as many demanding customers worldwide. 
@@ -3019,13 +3059,3 @@ Our solutions address varied needs across every domain, from startups and mid-si
 
 Our vision is to be the best development company. Be it cutting edge technology adoption and implementation, nurturing our elite development team, or embracing new processes and models. Building on our vast real-world experience we assist our customers spearhead their fields.
 Phone: +972 (74) 703-0232",https://il.linkedin.com/jobs/view/java-solution-architect-at-codevalue-4503481643,2027-03-22,
-GNC Engineer,Full-time,Master's Degree,6 - 10 Years,Kfar Saba,Information Technology,2026-12-06,2027-03-22,"01 ORIGIN_POINTASIO develops combat-proven systems that empower tactical forces at the edge. Combining advanced technology with operational simplicity, our solutions support mission planning, situational awareness, resilient navigation, and more, enabling battalions to operate independently and achieve mission success. 02 BEARINGWe are looking for a hands-on Guidance, Navigation & Control (GNC) Engineer to own the GNC of a new autonomous airborne system. This is an opportunity to take a system from proof of concept to an operational product. You will design the guidance, control and navigation algorithms at the heart of the system, develop the calibration and alignment of its navigation system, and keep its performance sharp as the system and its operating conditions evolve. Working closely with systems, software, mechanics and integration teams, you will see your algorithms move from simulation to the lab and into live field trials. 03 WAYPOINTS 01 Design guidance and control: Develop guidance laws and flight control algorithms for a new autonomous airborne system, across all flight phases. 02 Build the navigation solution: Develop navigation and state estimation algorithms, including multi-sensor fusion, that deliver an accurate and robust solution under demanding flight conditions. 03 Adapt GNC to every configuration: Update and retune the algorithms as the system evolves, including changes in mass properties, center of gravity, inertia, aerodynamics and operating conditions. 04 Calibrate and align: Develop calibration and alignment algorithms for the navigation system, and define the related procedures for testing and production. 05 Own the GNC baseline: Take over the existing GNC code, master it, and mature it with the software team into robust real-time embedded code. 06 Simulate, test and prove: Build and maintain 6-DOF simulation and Monte Carlo analysis, support SIL/HIL, integration and field tests, analyze flight data and drive accuracy and robustness to the required levels. 07 Drive future improvements: Lead the GNC roadmap for next phases, extending the system's capabilities, operating envelope and performance. 04 CALIBRATION› B. Sc. or M. Sc. in Aerospace, Mechanical or Electrical Engineering, with a specialization in control, guidance or navigation.› At least 7 years of hands-on GNC experience in autonomous airborne systems.› Strong background in control theory, flight dynamics and guidance laws.› Proven experience in navigation, sensor fusion and Kalman filter design.› Proficiency in MATLAB/Simulink and in developing 6-DOF simulations and using AI tools.› Programming skills in C/C++ and Python, and experience taking algorithms from simulation to embedded real-time code.› A hands-on approach to lab, HIL and field testing, and to flight data analysis.› Ability to work independently in a small, multidisciplinary team, with strong communication skills. 05 SIGNAL_BOOST+ Vision-aided navigation or guidance.+ Aerodynamic modeling using CFD or wind tunnel data.+ Taking a defense or aerospace product from prototype to production.+ Safety-critical development and aerospace quality standards. Why Join Us? Be part of a diverse, mission-driven team building next-generation AI and defense technologies. At ASIO, innovation moves fast, collaboration comes naturally, and every employee has the opportunity to create solutions that make a real-world difference.",http://www.asiotech.com,https://il.linkedin.com/company/asiotech,Asio Technologies,https://media.licdn.com/dms/image/v2/D4D0BAQHEOHOw5uh6XA/company-logo_200_200/B4DZuOIaE1IEAI-/0/1767616127851/asiotech_logo?e=2147483647&v=beta&t=DshxmZNigtadvKp-Nw4aDdUIiQ_USOSYwRhiZzfvTMg,,,,http://www.asiotech.com,,"ASIO Technologies develops combat-proven systems for the tactical edge.
-
-We focus on what actually decides outcomes on the battlefield:
-the ability of maneuvering forces to accelerate maneuver, operate independently, maintain situational awareness, and establish ground dominance while executing confidently in contested environments.
-
-ASIO’s solutions support ground forces across defense and Homeland Security missions, operating in GNSS-denied and complex operational conditions.
-
-Designed for real operational use, not demos, our systems are ready to deploy, fielded at scale, and continuously refined based on operational feedback.
-
-ASIO systems are operationally deployed with Israel Defense Forces units and defense customers overseas.",https://il.linkedin.com/jobs/view/gnc-engineer-at-asio-technologies-4502829022,2027-03-22,
