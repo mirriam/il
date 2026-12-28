@@ -1,4 +1,9 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Senior Software Engineer,Full-time,,6 - 10 Years,Tel Aviv-Yafo,Computer and Network Security,2026-10-29,2027-03-28,"About Us Gambit is the AI-native resilience platform that ensures digital continuity never expires. It maps cloud applications, their backups, Ia C, and security tools, and identifies recoverability gaps in real time. Gambit turns resilience assumptions into business certainty before an incident ever occurs. The Opportunity We are looking for a Senior Software Engineer to join our fast-growing team. In this high-impact role, you'll be instrumental in designing Gambit's innovative, high-scale systems, building modern cloud architectures from the ground up, and shaping the company's growing R&D department. This role is critical to our ability to scale quickly and effectively, as it drives end-to-end ownership of complex backend features and core systems. By combining strong technical judgment with a clear understanding of product impact, you'll help maintain high standards of scalability, reliability, and quality while moving at a fast pace. About The Role Design and build cloud-native, core backend architectures that deliver scalability, reliability, and security. Own critical system components, workflows, and complex technical challenges. Collaborate with product, platform, and research teams, while working closely with engineering leadership to drive technical direction. Mentor team members and champion strong engineering standards, design best-practices, and code quality. Make forward-thinking, practical technical decisions fitting an evolving system in a rapidly growing field. Leverage modern technologies, cloud infrastructure, and engineering tools to quickly deliver advanced resiliency solutions. Requirements 7+ years of backend engineering experience in strong engineering teams (startup or mature) – a must. Deep knowledge of cloud architecture, microservices, and modern databases, including designing and refactoring complex systems – a must. Experience working with coding agents on features end to end, from ideation through review to production. Strong understanding of distributed systems and scalable cloud-native design. Ability to make practical, forward-thinking technical decisions in fast-moving environments. Excellent communication and collaboration skills across technical and product teams. Comfortable taking ownership and managing priorities in a fast-paced startup setting Nice to Have Experience with Golang, Graph QL, Python, Protobuf, and g RPC. Experience working across multi-cloud environments (AWS, Azure, GCP) and Infrastructure as Code (Terraform). Previous experience as a Tech Lead or mentoring and leading complex engineering projects. Background from elite technological military units or high-growth cybersecurity startups. Please view our Candidate Privacy Notice athttps://gambit. security/candidates-privacy-notice.",careers@gambit.securi,https://www.linkedin.com/company/gambitsecurity,Gambit Security,https://cdn.prod.website-files.com/69944dd945f20ca4a27a7c47/6a54a6cda4e27dc22b8fa271_Home%20thumbnail-%201920x1080.jpg,Computer and Network Security,2024,Privately Held,https://gambit.security,"New York, New York","Gambit is the AI native resilience platform that ensures digital continuity never expires. 
+Designed to bridge the fragmented nature of recovery operations, Gambit provides a unified governance and control plane across cloud, backups, security tools, and Infrastructure as Code (IaC) to reconcile intent with live reality. 
+
+By mapping applications, identifying resilience gaps, and validating recovery paths in real-time, Gambit turns resilience assumptions into business certainty - before an incident ever occurs. 
+Already trusted by global enterprises to minimize disruption and automate compliance, Gambit enables organizations to stay ahead of ransomware attacks, innovate at speed while proving their recoverability on demand.",https://il.linkedin.com/jobs/view/senior-software-engineer-at-gambit-security-4506878064,2027-03-28,
 Senior Product Manager,Full-time,,3 - 5 Years,Tel Aviv-Yafo,Computer and Network Security,2026-12-23,2027-03-28,"Terra Security provides agentic AI-powered continuous penetration testing aligned to code changes and evolving attack surfaces, combining a swarm of trained AI agents with human supervision for safety and control. Fortune 500 organizations trust Terra to help test their attack surfaces across the web, AI, internal apps, APIs, mobile, networks, and the cloud. Summary As a Senior Product Manager, you will shape the products that power our AI-driven security swarm. We are looking for a high-impact product manager who can turn complex security problems into a product that customers trust and use every day. You will likely start with internal and external network pentesting, and your focus may change as the product and company grow. What You’ll Do Own the roadmap for a core product area and set clear priorities based on customer value and business impact Meet regularly with customers, security teams, and pentesters to understand their problems and test solutions Partner with engineers, security researchers, and designers to ship AI-native features from idea through production Define how AI agents and people work together, including approvals, controls, and explainable results Set success metrics for quality, accuracy, and adoption, and use them to decide what to build next Work with sales, customer success, and marketing to launch features and bring field feedback into the roadmap Requirements: 5+ years of product management experience with B 2 B Saa S products Proven record of owning complex, technical products from discovery to launch and iteration Strong technical fluency; able to discuss architecture, APIs, and trade-offs with engineers Hands-on experience with AI products, or daily use of AI tools to research, prototype, and build Self-starter who thrives in ambiguity and makes sound decisions with incomplete information Clear communicator in English, with customers, executives, and engineers Advantage Background in cybersecurity, such as network security, application security, or pentesting Experience shipping products based on LLMs or AI agents, including evaluation of output quality Experience with enterprise customers in regulated industries, such as financial services Previous hands-on role in engineering or security research.",press@terra.securi,https://www.linkedin.com/company/terrasecurity,Terra Security,https://cdn.prod.website-files.com/69a98b4b24c294851cb127c9/69c2b749dbae4ff1361c1c55_Terra_logo.png,Computer and Network Security,2024,Privately Held,https://www.terra.security/,"Boston, Massachusetts","Terra Security is the leading Agentic-AI-powered platform for continuous Offensive Security. Designed for security teams operating in fast-moving, complex environments, Terra combines the scale and efficiency of fine-tuned AI agents with the precision and control of human oversight. By aligning every test with each organization's unique business logic and risk profile, Terra delivers tailored, exploit-driven findings that expose what truly matters.",https://il.linkedin.com/jobs/view/senior-product-manager-at-terra-security-4505572057,2027-03-28,
 Senior Backend Developer,Full-time,Master's Degree,3 - 5 Years,Tel Aviv-Yafo,Information Technology,2026-07-12,2027-03-28,"Join our dynamic and innovative team as a Senior Backend Developer, where you will play a key role in designing, developing, and maintaining high-quality web applications. Utilizing your expertise in Node. js and Type Script, you will work on cutting-edge projects that drive our company's success and deliver outstanding user experiences. What You'll do: Design and build backend services in Node. js and Type Script (80-90% of the role), with some frontend work when needed (No prior frontend experience required, just an open mind)Collaborate with cross-functional teams including designers, product managers, architects, and other developers, to deliver high-quality solutions Architect and implement new features and enhancements, ensuring high performance and responsiveness Perform code reviews, provide constructive feedback Optimize applications for scalability, reliability, and maintainability Work in high-scale production enterprise environment affecting millions of vehicles Troubleshoot and debug issues, ensuring timely resolution and minimal disruption to users Requirements 5+ years of hands-on backend development experience Strong experience with Node. js and Type Script in production systems Experience with message queues and event-driven architecture (e. g., Rabbit MQ, Kafka, Pub/Sub)Solid experience with SQL databases (e. g., Postgre SQL), including schema design and query optimization Proven experience owning services in a live, high-scale production environment Strong communication skills and the ability to influence and align stakeholders across teams Experience with cloud infrastructure and containers - working with GCP/AWS/Other cloud Advantages Experience integrating AI/LLM models into backend services through SDKs and APIs (e. g., Vertex AI, Open AI, Anthropic), with production concerns such as structured outputs, tool calling, evaluation, cost and latency Experience with microservices and distributed systems Experience working in a large or enterprise R&D organization, collaborating across multiple teams with shared ownership and dependencies.",hey@autofleet.io,https://il.linkedin.com/company/autofleet,Autofleet (an Element Mobility company),https://cdn.prod.website-files.com/62efd8600e99ef30950239a5/62f8aa2188d7cc1366f886f4_autofleet-logo-footer.svg,Logistics & Transportation,,,http://www.autofleet.io,"7 Booth 3969 West Hall, LVCC Mobility leaders happy hour at CES Join mobility leaders to connect, learn, and have","Autofleet is the leading optimization platform for fleets and mobility operators. A wholly owned subsidiary of Element Fleet Management, Autofleet’s AI-powered platform streamlines and automates fleet operations across industries, maximizing efficiency and customer experience with innovative technology. 
 
@@ -2839,84 +2844,3 @@ Oracle Database Administrator Team Lead,Full-time,Bachelor's Degree,1 - 2 Years,
 כחברת בוטיק, אנו מקפידים על קשר אישי עם המועסקים ועל יחס מקצועי ואמין ללקוחותינו.
 
 החזון שלנו ליצור התאמה מושלמת בין חברות הייטק בישראל לבין מועמדים מוכשרים ואיכותיים, תוך קידום חדשנות וצמיחה בתעשיית ההייטק הישראלית.",https://il.linkedin.com/jobs/view/oracle-database-administrator-team-lead-at-nisha-pro-4504203645,2027-03-25,
-Global Treasurer,Full-time,Master's Degree,6 - 10 Years,"Tel Aviv District, Israel",Travel Arrangements,2026-12-09,2027-03-25,"Talma Group | Tel Aviv, Israel Azrieli, Tel Aviv | HQ Finance | Reporting to the Group CFOGlobal scope: all Talma Group entities across the Americas, EMEA, Israel, Australia and Canada About Talma Talma is a global travel group working where travel and technology meet. Founded in 1987 as a small travel office, we now generate $1. 6 billion in annual sales and serve more than 3, 000 business clients in over 25 countries. In recent years we have grown through acquisitions in the US, the UK, Australia and Canada, and we are still growing. Why Join Us Our growth has created a rare opportunity: to shape how treasury works across an international group. As our Global Treasurer, you will work closely with the Group CFO and with finance teams around the world, set the strategy and see your decisions make a difference across every region. If you enjoy building processes and making them work on a global scale, we would love to meet you. 1. Position Overview The Global Treasurer is responsible for developing, implementing and overseeing the Group’s global treasury strategy, policies, processes and controls. The role optimizes liquidity, manages cash flow, oversees banking relationships, mitigates financial risk and ensures effective treasury governance across legal entities and regions. The position partners with regional finance teams to establish a centralized framework while supporting local requirements. 2. Key Responsibilities Global Cash Management & Liquidity.
-
-• Establish centralized visibility over global cash balances and monitor daily cash positions.
-
-• Develop short- and long-term forecasts, including a rolling 13-week cash flow forecast.
-
-• Optimize liquidity, cash allocation, cash pooling and intercompany funding; reduce idle cash and borrowing costs. Banking Relationships & Account Management
-
-• Manage global banking relationships, including Chase, Brex and regional banking partners.
-
-• Maintain a centralized bank account register and standardize account opening, closing and maintenance.
-
-• Review fees, negotiate terms, optimize corporate card rebates and payment solutions.
-
-• Ensure segregation of duties, access controls and appropriate banking permissions. Treasury Policies & Internal Controls
-
-• Develop and implement a Global Treasury Policy and payment authorization matrix.
-
-• Define approval limits, dual authorization and segregation of payment preparation, approval and reconciliation.
-
-• Review signatories and banking permissions periodically; monitor compliance with local requirements. Cash Flow Forecasting & Working Capital
-
-• Lead consolidated forecasting and partner with regional finance leaders to improve accuracy.
-
-• Monitor collections, supplier payments, settlement cycles and working capital.
-
-• Develop treasury KPIs and management reporting. Foreign Exchange & Financial Risk Management
-
-• Identify and monitor FX, interest rate and counterparty exposures.
-
-• Develop hedging policies, evaluate instruments and maintain approved risk limits. Intercompany Funding & Capital Structure
-
-• Manage intercompany loans, funding documentation and approvals.
-
-• Coordinate with Tax and Legal on transfer pricing, withholding tax and regulatory requirements.
-
-• Monitor financing facilities, covenants and debt; support acquisition financing. Treasury Systems & Automation
-
-• Evaluate treasury management systems and bank-to-ERP integrations.
-
-• Automate cash reporting, dashboards and reconciliations with Group Finance and IT. M&A and Integration
-
-• Support treasury due diligence and evaluate acquired entities’ banking and liquidity risks.
-
-• Integrate acquired businesses into Group banking, payments and treasury controls. 3. Requirements Must-Have
-
-• Bachelor's degree in Finance, Accounting, Economics or a related field.
-
-• 8+ years of treasury experience, including at least 3 years in a senior or leadership role.
-
-• Experience managing treasury across multiple legal entities and countries in a multinational group.
-
-• Proven experience in global cash management, liquidity and cash flow forecasting, including 13-week forecasts.
-
-• Hands-on experience managing banking relationships and bank account structures.
-
-• Experience developing treasury policies, payment authorization matrices and internal controls.
-
-• Knowledge of FX and interest rate risk management and hedging.
-
-• Fluent English, written and spoken. Nice-to-Have
-
-• Professional certification (CPA, CFA or CTP) or an MBA.
-
-• Experience implementing a Treasury Management System (TMS) and bank-to-ERP integrations.
-
-• M&A experience, including treasury due diligence and integration of acquired businesses.
-
-• Experience with intercompany funding, transfer pricing and withholding tax.
-
-• Experience with debt facilities and covenant monitoring.
-
-• Experience in a US-listed or PE-backed company.",http://www.talma.com,https://uk.linkedin.com/company/talma-travel,Talma Travel Solutions,https://media.licdn.com/dms/image/v2/D560BAQEectsHgBsu6w/company-logo_200_200/B56Z9r3ZJSHUAE-/0/1784221111062/talma_travel_logo?e=2147483647&v=beta&t=ZNTWIyN2gxuzdy4KPtSry-hn7YQaz7CyQRnzlxxI9fA,Travel Arrangements,1987,Privately Held,http://www.talma.com/,London,"More than 40 years ago, Talma began as a modest travel office powered by one woman’s unwavering belief in exceptional service. That woman was Talma herself, and that initial spark grew exponentially into today’s Talma Travel Solutions, guided by her values ever since. It wasn’t just a branding decision; it was a tribute to her energy, determination, & dedication to every traveler who walked through the door.
-
-Visionary leader Iya Magen stepped in as CEO in 2018 and set a bold new trajectory: expand globally through strategic acquisitions and build cutting-edge technology for simpler, faster, and more personal travel. That vision fueled the worldwide growth of Talma Travel Solutions and led to key acquisitions—including Norad Travel, Blue Cube Travel, Brickell Travel, Arbitrip, Black Rabbit, Solutions Travel, Bay Travel Group, and others—each one strengthening our global reach and local expertise.
-
-Today, Talma Travel Solutions is recognized worldwide as a leader at the intersection of travel and technology. Yet our core remains unchanged:
-
-Determined, Empathetic, & Always Ready to Go the Extra Mile.
-
-We believe technology is no longer the future, it is the present and it is affecting every aspect of our lives. That is why we invest and promote in technological incubators. We understand the challenges our clients face in today’s advanced and fast-changing technological world, and provide the most updated systems and tools in the industry, including price prediction, price comparison, and cost saving.",https://il.linkedin.com/jobs/view/global-treasurer-at-talma-travel-solutions-4506153689,2027-03-25,
